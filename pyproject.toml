@@ -1,0 +1,4 @@
+[project]
+name = "huveb"
+version = "0.1.0"
+description = "Slash norm checks for file paths (python, single file, no dependencies)"
